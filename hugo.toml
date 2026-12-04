@@ -46,15 +46,34 @@ target = 'css'
 ############################# Modules ############################
 [module]
 [[module.mounts]]
-source = 'assets'
-target = 'assets'
+  source = 'assets'
+  target = 'assets'
 [[module.mounts]]
-disableWatch = true
-source = 'hugo_stats.json'
-target = 'assets/notwatching/hugo_stats.json'
+  disableWatch = true
+  source = 'hugo_stats.json'
+  target = 'assets/notwatching/hugo_stats.json'
 [[module.mounts]]
-source = "content/posts"
-target = "content/english/blog"
+  source = 'content'
+  target = 'content'
+[[module.mounts]]
+  source = 'content/posts'
+  target = 'content/english/blog'
+[[module.mounts]]
+  source = 'static'
+  target = 'static'
+[[module.mounts]]
+  source = 'layouts'
+  target = 'layouts'
+[[module.mounts]]
+  source = 'data'
+  target = 'data'
+[[module.mounts]]
+  source = 'i18n'
+  target = 'i18n'
+
+
+
+
 ############################# Outputs ############################
 [outputs]
 home     = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "llms", "llmsfull", "md"]

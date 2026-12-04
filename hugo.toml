@@ -57,7 +57,7 @@ target = 'css'
   target = 'content'
 [[module.mounts]]
   source = 'content/posts'
-  target = 'content/english/blog'
+  target = 'content/blog'
 [[module.mounts]]
   source = 'static'
   target = 'static'

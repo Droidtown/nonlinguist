@@ -53,7 +53,7 @@ target = 'css'
   source = 'hugo_stats.json'
   target = 'assets/notwatching/hugo_stats.json'
 [[module.mounts]]
-  source = 'content'
+  source = 'content/english'
   target = 'content'
 [[module.mounts]]
   source = 'content/posts'

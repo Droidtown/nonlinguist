@@ -1,13 +1,14 @@
 ---
 # Banner
 banner:
-  title: "NonLinguist"
-  content: "A nonlinguist's viewpoints on Natural Language Processing (NLP), AI and linguistic technologies. Nope, I don't have a PhD."
+  title: "The Ultimate Starter Template You Need To Start Your Hugo Project"
+  content: "Hugoplate is a free starter template built with Hugo and TailwindCSS, providing everything you need to jump-start your Hugo project and save valuable time."
   image: "/images/banner.png"
+  image_alt: "Illustration of a person working on a laptop at a desk"
   button:
     enable: true
-    label: "閱讀文章 (Read Blog)"
-    link: "/blog"
+    label: "Fork Deploy and Edit Online 🚀"
+    link: "https://app.sitepins.com/new/clone?name=Hugoplate&repository=https://github.com/zeon-studio/hugoplate?aff=hugoplate"
 
 # Features
 features:

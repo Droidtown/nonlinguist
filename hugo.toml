@@ -52,8 +52,9 @@ target = 'assets'
 disableWatch = true
 source = 'hugo_stats.json'
 target = 'assets/notwatching/hugo_stats.json'
-
-
+[[module.mounts]]
+source = "content/posts"
+target = "content/english/blog"
 ############################# Outputs ############################
 [outputs]
 home     = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "llms", "llmsfull", "md"]
@@ -166,10 +167,3 @@ lazy = true
 [[params.plugins.js]]
 link = "plugins/youtube-lite.js" # https://github.com/gethugothemes/hugo-modules/tree/master/videos
 lazy = true
-[module]
-  [[module.mounts]]
-    source = "content"
-    target = "content"
-  [[module.mounts]]
-    source = "content/posts"
-    target = "content/english/blog"

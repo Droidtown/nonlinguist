@@ -8,7 +8,7 @@
               src="/images/banner.png" 
               alt="NonLinguist Banner" 
               style="height: 2.75rem; width: auto;" 
-              class="object-contain rounded cursor-pointer transition-transform duration-300 ease-out hover:scale-150 hover:z-10" 
+              class="object-contain rounded cursor-pointer transition-transform duration-300 ease-out origin-right hover:scale-150 hover:z-10" 
             />
             <h1 class="mb-0 leading-none">{{ .Title | title }}</h1>
           </div>
@@ -22,15 +22,25 @@
 
   <section class="section">
     <div class="container">
-      <div class="row">
-        {{ $paginator:= .Paginate (where site.RegularPages "Section" "blog") }}
-        {{ range $paginator.Pages }}
-          <div class="md:col-6 lg:col-4 mb-14">
-            {{ partial "components/blog-card" . }}
+      <div class="row gx-5">
+        <!-- blog posts -->
+        <div class="lg:col-8">
+          <div class="row">
+            {{ $paginator:= .Paginate (where site.RegularPages "Section" "blog") }}
+            {{ range $paginator.Pages }}
+              <div class="md:col-6 mb-14">
+                {{ partial "components/blog-card" . }}
+              </div>
+            {{ end }}
           </div>
-        {{ end }}
+          {{ partial "components/pagination.html" . }}
+        </div>
+        <!-- sidebar (Tags) -->
+        <div class="lg:col-4">
+          {{ $widget:= site.Params.widgets.sidebar }}
+          {{ partialCached "widgets/widget-wrapper" ( dict "Widgets" $widget "Scope" . ) }}
+        </div>
       </div>
-      {{ partial "components/pagination.html" . }}
     </div>
   </section>
 {{ end }}

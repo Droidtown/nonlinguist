@@ -35,7 +35,6 @@
       </li>
     </ul>
   {{ end }}
-  //<p class="mb-6">{{ .Summary | plainify }}</p>
   {{ $cleanSummary := replaceRE (printf "^\\s*%s\\s*" (replaceRE "([.\\+\\*\\?\\^\\$\\(\\)\\[\\]\\{\\}\\|\\\\])" "\\\\$1" .Title)) "" (.Summary | plainify) }}
 <p class="mb-6 line-clamp-3">{{ $cleanSummary }}</p>
   <a class="btn btn-outline-primary btn-sm" href="{{ .RelPermalink }}">

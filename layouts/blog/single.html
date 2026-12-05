@@ -45,7 +45,9 @@
             </li>
           </ul>
           <div class="content mb-10">
+            {{ if findRE "<h[2-6]" .Content }}
             {{ partial "toc.html" (dict "Class" "blog" "Collapsed" false "TableOfContents" .TableOfContents ) }}
+            {{ end}}
           {{ .Content | replaceRE "(?s)^\\s*<h1[^>]*>.*?</h1>\\s*" "" | safeHTML }}
           </div>
           <div class="row items-start justify-between">
